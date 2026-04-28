@@ -1,0 +1,53 @@
+# ============================================================
+# KLRT-ABS-C project .gitignore
+# ============================================================
+
+# Compiled binary
+klrt_abs
+KLRT-ABS
+KLRT-ABS.exe
+*.exe
+*.out
+*.app
+
+# Object and intermediate files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+cmake-build-*/
+
+# Generated logs / temporary outputs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Optional experiment output files
+results/
+output/
+*.csv
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git temporary files
+*.orig
+*.rej
